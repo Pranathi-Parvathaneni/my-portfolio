@@ -48,7 +48,7 @@ const css = `
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f6f7fb;color:#16181d}
 .wrap{max-width:960px;margin:0 auto;padding:44px 32px 40px}
 .hero{display:flex;gap:36px;align-items:center;flex-wrap:wrap;padding:44px 40px;border-radius:24px;background:linear-gradient(135deg,#312e81 0%,#4f46e5 52%,#7c3aed 100%);box-shadow:0 18px 40px rgba(49,46,129,.28);color:#fff}
-.photo{width:168px;height:168px;border-radius:50%;background:#c7d2fe center/cover no-repeat;border:5px solid rgba(255,255,255,.85)}
+.photo{width:168px;height:168px;border-radius:50%;background:url('/photo.jpg') center/cover no-repeat;border:5px solid rgba(255,255,255,.85)}
 h1{font-size:44px;line-height:1.1;margin:0 0 10px;letter-spacing:-1px;color:#fff}
 .role{margin:0 0 14px;color:#c7d2fe;font-weight:600;font-size:17px}
 .intro{margin:0;line-height:1.65;color:#e0e7ff;font-size:17px;max-width:56ch}
