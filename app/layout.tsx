@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "pranathi parvathaneni",
+  title: "Pranathi Parvathaneni",
   description: "portfolio website of pranathi parvathaneni, a 3rd year CSE student",
 };
 
