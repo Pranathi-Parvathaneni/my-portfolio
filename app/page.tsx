@@ -85,7 +85,7 @@ export default function Home() {
             real team and ship things people use.
           </p>
           <div className="links">
-            <a href="https://github.com/nasa-india">GitHub</a>
+            <a href="https://github.com/pranathi-parvathaneni">GitHub</a>
             <a href="mailto:pranathiparvathaneni@gmail.com">Email</a>
           </div>
         </div>
